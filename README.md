@@ -175,14 +175,10 @@ Today I measured it on real hardware.
 
 ---
 
-*Updated daily. All results from real IBM quantum hardware.*
-*Sprint goal: quantum computing job by April 2026.*
+
 ```
 
 ---
-
-Paste this into your README.md, save it, then push:
-```
 git add README.md
 git commit -m "Add professional README with Day 1 results"
 git push origin main
