@@ -47,21 +47,6 @@ No simulators. No shortcuts. Real hardware every single day.
 | 03 | Quantum Gates: X, H, RZ, SX, CZ | — | — | ⏳ Upcoming |
 | 04 | Variational Quantum Eigensolver (VQE) | — | — | ⏳ |
 | 05 | QAOA — Quantum Optimization | — | — | ⏳ |
-| 06 | Quantum Error Mitigation (ZNE) | — | — | ⏳ |
-| 07 | Full Review — All circuits on real hardware | — | — | ⏳ |
-| 08 | Quantum Machine Learning — QSVM | — | — | ⏳ |
-| 09 | Variational Quantum Classifier (VQC) | — | — | ⏳ |
-| 10 | Project 1: QML Classifier (complete) | — | — | ⏳ |
-| 11 | Quantum Safe Cryptography | — | — | ⏳ |
-| 12 | Qiskit Finance — Portfolio Optimization | — | — | ⏳ |
-| 13 | Project 2: Quantum Portfolio Optimizer | — | — | ⏳ |
-| 14 | Molecular Simulation with VQE | — | — | ⏳ |
-| 15 | Project 3: Drug Discovery Simulator | — | — | ⏳ |
-| 16 | Resume + LinkedIn Update | — | — | ⏳ |
-| 17 | Job Applications — Batch 1 | — | — | ⏳ |
-| 18 | Interview Prep + LeetCode | — | — | ⏳ |
-| 19 | Job Applications — Batch 2 | — | — | ⏳ |
-| 20 | Final Push + LinkedIn Article | — | — | ⏳ |
 
 ---
 
